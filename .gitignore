@@ -1,0 +1,12 @@
+backend/db.sqlite3
+backend/media/
+backend/venv/
+__pycache__/
+app/build/
+app/.dart_tool/
+
+# Local and backup files
+.env
+.env.*
+!*.example
+app/lib_backup_*/
